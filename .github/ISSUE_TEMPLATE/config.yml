@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Open Research tasks
+    url: https://dmsinstitute.org/research/
+    about: Browse open tasks before submitting a result.
+  - name: Email DMSI (no GitHub account)
+    url: https://dmsinstitute.org/research/emergent-spacetime/#contribute
+    about: Send a result by email using the plain-text template on the project page.

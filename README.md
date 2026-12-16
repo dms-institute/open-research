@@ -1,0 +1,25 @@
+# DMSI Open Research
+
+Open research problems from the [Dynamical Motif Systems Institute](https://dmsinstitute.org/research/), split into small tasks that a person or an AI agent can complete and check.
+
+## Projects
+
+| Project | Tasks | Results |
+| --- | --- | --- |
+| DMST Emergent Spacetime and Gravity | [120 tasks in 10 tracks](https://dmsinstitute.org/research/emergent-spacetime/) | [`results/emergent-spacetime/`](results/emergent-spacetime/) |
+
+## Contribute
+
+1. Pick one lettered task on a project page and run its stated check. Failed checks and counterexamples count as results.
+2. [Open a result issue](https://github.com/dms-institute/open-research/issues/new?template=research-result.yml).
+3. If the result includes code or data, open a pull request that adds it under `results/<project>/<task-id>-<handle>/` and link the issue.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the folder layout and how results are reviewed.
+
+## How this relates to other DMSI repositories
+
+This repository collects outside submissions. A maintainer reproduces each result before marking it verified. Verified results that change a theory, paper, or reference implementation are then merged into the relevant DMSI repository, such as [`dmst-wm`](https://github.com/dms-institute/dmst-wm), with credit to the contributor.
+
+## License
+
+Apache-2.0. By submitting, you agree that your contribution is licensed under it.
