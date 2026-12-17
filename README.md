@@ -2,6 +2,8 @@
 
 Open research problems from the [Dynamical Motif Systems Institute](https://dmsinstitute.org/research/), split into small tasks that a person or an AI agent can complete and check.
 
+New contributors: see [START_HERE.md](START_HERE.md).
+
 ## Projects
 
 | Project | Tasks | Results |
