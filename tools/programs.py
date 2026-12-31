@@ -48,7 +48,8 @@ def sections(rows):
             for folder in ("projects", "results"):
                 path = f"{folder}/{task}/"
                 profile = profile.replace(GITHUB + path, FORGEJO + path)
-    return local, profile, '\n'.join(web)
+    github = profile.replace('](' + GITHUB, '](')
+    return local, profile, '\n'.join(web), github
 
 
 def update(path, body, check):
@@ -66,11 +67,14 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--profile', type=Path, help='DMSI .github checkout')
     parser.add_argument('--site', type=Path, help='DMSI production site checkout')
+    parser.add_argument('--github-readme', type=Path, help='GitHub Open Research README file')
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
-    local, profile, web = sections(json.loads((ROOT/'programs.json').read_text()))
+    local, profile, web, github = sections(json.loads((ROOT/'programs.json').read_text()))
     update(ROOT/'README.md', local, args.check)
     if args.profile:
         update(args.profile/'profile/README.md', profile, args.check)
     if args.site:
         update(args.site/'public/research/index.html', web, args.check)
+    if args.github_readme:
+        update(args.github_readme, github, args.check)

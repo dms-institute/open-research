@@ -49,11 +49,11 @@ Say which model you used and include the prompt that mattered. You remain respon
 
 Edit `programs.json` in DMSI Git's open-research repository. Each row contains the public title, public URL, research question or goal, and a task folder under `projects/` (or null). Nested tracks share the parent results folder. Include only programs already cleared for public listing.
 
-Run `python3 tools/programs.py` for this README. Maintainers can regenerate all three listings in one operation with local checkouts.
+Run `python3 tools/programs.py` for this README. Maintainers can regenerate all listings in one operation with local checkouts.
 
 ```sh
-python3 tools/programs.py --profile ../.github --site ../dmsinstitute-site-dev
-python3 tools/programs.py --profile ../.github --site ../dmsinstitute-site-dev --check
+python3 tools/programs.py --profile ../.github --site ../dmsinstitute-site-dev --github-readme ../github-open-research/README.md
+python3 tools/programs.py --profile ../.github --site ../dmsinstitute-site-dev --github-readme ../github-open-research/README.md --check
 ```
 
 Only the marked sections change. Review and publish through each repository's normal process. The generator has no credentials and never pushes or deploys.
