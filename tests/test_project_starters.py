@@ -22,9 +22,18 @@ class Starters(unittest.TestCase):
         self.assertAlmostEqual(moment(10, .60), 58.8399)
         self.assertGreater(moment(10, .60), moment(21, .15))
 
+    def test_capacity(self):
+        model = runpy.run_path(str(PROJECTS / "cognitive-enhancement/capacity.py"))
+        for seed in range(3):
+            tasks = model["make_tasks"](seed)
+            short, long = ({c: model["solved"](tasks, c, b) for c in model["CAPACITIES"]}
+                           for b in (40, 1280))
+            self.assertEqual(max(short, key=short.get), 1)
+            self.assertEqual(max(long, key=long.get), 32)
+
     def test_projects(self):
         index = (ROOT / "README.md").read_text()
-        for name, prefix in (("optical-swarm", "SW"), ("humanoid", "HUM")):
+        for name, prefix in (("optical-swarm", "SW"), ("humanoid", "HUM"), ("cognitive-enhancement", "COG")):
             page = (PROJECTS / name / "README.md").read_text()
             ids = re.findall(r"^## (\S+-\d+[a-z]) ", page, re.M)
             self.assertEqual(len(ids), len(set(ids)))
