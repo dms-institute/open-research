@@ -1,8 +1,20 @@
 # Contributing
 
-## Submitting a result
+## Lean proofs
 
-Open a [result issue](https://github.com/dms-institute/open-research/issues/new?template=research-result.yml) for every submission, including failed checks. No GitHub account? Email contact@dmsinstitute.org using the plain-text template linked from the project page.
+Put one file at `results/lean/<ID>/<your-github-handle>/Proof.lean` with `import Goals` and `theorem solution : DMSI.<ID>`, then run:
+
+```
+python3 tools/dmsi.py check results/lean/<ID>/<your-github-handle>/Proof.lean
+```
+
+The check compiles the proof in a sandbox (Linux with `bwrap`), replays it through Lean's kernel, and confirms that the statement is unchanged and only Lean's standard axioms are used. Put its output in the pull request. Nothing runs automatically there: a maintainer reruns the check with the goals and checker from `main` before merging. No issue is needed.
+
+To propose a new goal, open an issue with the statement, why it matters and sources.
+
+## Submitting any other result
+
+Open a [result issue](https://github.com/dms-institute/open-research/issues/new?template=research-result.yml) for every submission of this kind, including failed checks. No GitHub account? Email contact@dmsinstitute.org using the plain-text template linked from the project page.
 
 If the result includes code, data, or output, open a pull request that adds one folder:
 

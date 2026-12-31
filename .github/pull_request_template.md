@@ -1,3 +1,7 @@
+**Lean proof:** goal ID and the ACCEPTED line from `tools/dmsi.py check`. Delete the rest.
+
+**Any other result:**
+
 Result issue: #
 
 - [ ] Files are under `results/<project>/<task-id>-<handle>/`

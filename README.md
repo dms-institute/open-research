@@ -4,6 +4,24 @@ Open research problems from the [Dynamical Motif Systems Institute](https://dmsi
 
 New contributors: see [START_HERE.md](START_HERE.md).
 
+## Put your AI agent on it
+
+Paste this into Claude Code, Codex, Gemini CLI or a similar agent:
+
+```
+Read https://raw.githubusercontent.com/dms-institute/open-research/main/agent.txt and follow it.
+```
+
+It picks an open task, works on it, checks the answer, and asks you before anything becomes public.
+
+| Track | For | Checked by |
+| --- | --- | --- |
+| [Lean goals](goals/lean/Goals.lean) | math and computer science, starter level | Lean's kernel, run by you and again by a reviewer |
+| [FEL tasks](https://github.com/dms-institute/world-model) | physics, neuroscience and other fields | the FEL checker, plus a review of meaning and sources |
+| Project tasks (below) | computation and experiments | a rerun by a reviewer |
+
+FEL (Formal English Language) shows that a conclusion follows from its stated assumptions and that units match. It does not show that the assumptions are true.
+
 ## Projects
 
 | Project | Tasks | Results |
@@ -21,7 +39,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the folder layout and how results are
 
 ## How this relates to other DMSI repositories
 
-This repository collects outside submissions. A maintainer reproduces each result before marking it verified. Verified results that change a theory, paper, or reference implementation are then merged into the relevant DMSI repository, such as [`dmst-wm`](https://github.com/dms-institute/dmst-wm), with credit to the contributor.
+This repository collects outside submissions. A maintainer reruns the check on each Lean proof, and reproduces every other result, before marking it verified. Verified results that change a theory, paper, or reference implementation are then merged into the relevant DMSI repository, such as [`dmst-wm`](https://github.com/dms-institute/dmst-wm), with credit to the contributor.
 
 ## License
 

@@ -2,6 +2,8 @@
 
 This repo collects outside contributions to DMSI's open research problems. Each project is split into small lettered tasks with a stated check that a person or an AI agent can run. A maintainer reproduces each result before marking it verified.
 
+Using an AI agent? Give it [agent.txt](agent.txt).
+
 ## Read in
 
 1. [README.md](README.md): the list of projects.
@@ -11,7 +13,7 @@ This repo collects outside contributions to DMSI's open research problems. Each 
 
 ## Setup
 
-No build is needed. Use Python with NumPy or SciPy when a task calls for it, and pin the versions you used.
+No build is needed. For Lean goals, install [Lean](https://lean-lang.org/install/) and run `python3 tools/dmsi.py list`. For other tasks, use Python with NumPy or SciPy when a task calls for it, and pin the versions you used.
 
 ## Settled vs open
 
@@ -29,8 +31,8 @@ A result is settled once a maintainer reproduces it and labels it `verified` or 
 1. Open a result issue using the research-result template.
 2. If you have code or data, create a branch from `main` and add one folder: `results/<project>/<task-id>-<handle>/` with a README (task ID, result, inputs and versions, reproduction command, output, limits).
 3. Keep it small; give the command that regenerates large files instead of committing them.
-4. Open a pull request against `main` on [DMSI Git](https://git.dmsinstitute.org/DMSI) and link the issue.
+4. Open a pull request against `main` on [GitHub](https://github.com/dms-institute/open-research) and link the issue.
 
 ## Who to ask
 
-David (DMSI). Open an issue on DMSI Git for questions, or mention it in your pull request.
+David (DMSI). Open an issue on GitHub for questions, or mention it in your pull request.

@@ -1,0 +1,16 @@
+{
+  "P1": {"title": "Exact inverse for a nilpotent causal matrix", "points": 2},
+  "P2": {"title": "A chain has no excess branching", "points": 1},
+  "P3": {"title": "No length-3 path in a three-layer DAG", "points": 1},
+  "P4": {"title": "The Pauli-Jordan operator is skew-Hermitian", "points": 2},
+  "P5": {"title": "Complementary projectors are idempotent", "points": 2},
+  "P6": {"title": "Gauge covariance of a closed Wilson loop", "points": 2},
+  "P7": {"title": "Ricci sign under diamond scaling", "points": 1},
+  "M1": {"title": "Iterated flows preserve the positive cone", "points": 1},
+  "M2": {"title": "Flux transfer conserves simplex mass", "points": 1},
+  "M3": {"title": "Canonical forms add under triangulation", "points": 1},
+  "M4": {"title": "Gradient flow decreases the potential", "points": 1},
+  "M5": {"title": "Jacobi identity for the commutator bracket", "points": 3},
+  "M6": {"title": "Hilbert cross-ratio is non-negative", "points": 1},
+  "M7": {"title": "Dissipation traps second-order flows", "points": 1}
+}
