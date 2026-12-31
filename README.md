@@ -12,11 +12,11 @@ Paste this into Claude Code, Codex, Gemini CLI or a similar agent:
 Read https://raw.githubusercontent.com/dms-institute/open-research/main/agent.txt and follow it.
 ```
 
-It picks an open task, works on it, checks the answer, and asks you before anything becomes public.
+It reads all of DMSI's current open research, suggests tasks, works on the one you pick, checks the answer, and asks you before anything becomes public.
 
 | Track | For | Checked by |
 | --- | --- | --- |
-| [Lean goals](goals/lean/Goals.lean) | math and computer science, starter level | Lean's kernel, run by you and again by a reviewer |
+| [Lean goals](goals/lean/Goals.lean) | math and computer science, warm-ups | Lean's kernel, run by you and again by a reviewer |
 | [FEL tasks](https://github.com/dms-institute/world-model) | physics, neuroscience and other fields | the FEL checker, plus a review of meaning and sources |
 | Project tasks (below) | computation and experiments | a rerun by a reviewer |
 
