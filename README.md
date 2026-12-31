@@ -35,11 +35,11 @@ FEL (Formal English Language) shows that a conclusion follows from its stated as
 | [Mind uploading](https://dmsinstitute.org/research/mind-uploading/) | What would a gradual change of substrate have to preserve? | [Explore](https://dmsinstitute.org/research/mind-uploading/) |
 | [Mathematics](https://dmsinstitute.org/research/math/) | Study effective dynamics and tackle open proof goals. | [Explore](https://dmsinstitute.org/research/math/) |
 | [Emergent spacetime and gravity](https://dmsinstitute.org/research/emergent-spacetime/) | Can a discrete causal structure recover gravitational physics? | [Tasks](projects/emergent-spacetime/) · [Results](results/emergent-spacetime/) |
-| [Dynamical Motif Systems Theory](https://git.dmsinstitute.org/DMSI/dmst-wm) | Investigate stable patterns of relations through models and proofs. | [Explore](https://git.dmsinstitute.org/DMSI/dmst-wm) |
+| [Dynamical Motif Systems Theory](https://github.com/dms-institute/dmst-wm) | Investigate stable patterns of relations through models and proofs. | [Explore](https://github.com/dms-institute/dmst-wm) |
 | [Artificial intelligence](https://github.com/dms-institute/geometric-cognition) | Test geometric approaches to reasoning on puzzles. | [Explore](https://github.com/dms-institute/geometric-cognition) |
 | [AI safety](https://github.com/dms-institute/ai-safety) | What keeps an AI safe as it gets more capable? | [Tasks](projects/ai-safety/) · [Results](results/ai-safety/) |
-| [Optical swarm](https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/projects/optical-swarm) | Check the physical limits of networks of miniature optical sensors. | [Tasks](projects/optical-swarm/) · [Results](results/optical-swarm/) |
-| [Self-assembling humanoid](https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/projects/humanoid) | Test mechanical and cost assumptions for a robot under $1,000. | [Tasks](projects/humanoid/) · [Results](results/humanoid/) |
+| [Optical swarm](https://github.com/dms-institute/open-research/tree/main/projects/optical-swarm) | Check the physical limits of networks of miniature optical sensors. | [Tasks](projects/optical-swarm/) · [Results](results/optical-swarm/) |
+| [Self-assembling humanoid](https://github.com/dms-institute/open-research/tree/main/projects/humanoid) | Test mechanical and cost assumptions for a robot under $1,000. | [Tasks](projects/humanoid/) · [Results](results/humanoid/) |
 <!-- programs:end -->
 
 ## Contribute
