@@ -8,6 +8,7 @@
   ["Emergent spacetime and gravity", "https://dmsinstitute.org/research/emergent-spacetime/", "Can a discrete causal structure recover gravitational physics?", "emergent-spacetime"],
   ["Dynamical Motif Systems Theory", "https://git.dmsinstitute.org/DMSI/dmst-wm", "Investigate stable patterns of relations through models and proofs.", null],
   ["Artificial intelligence", "https://github.com/dms-institute/geometric-cognition", "Test geometric approaches to reasoning on puzzles.", null],
+  ["AI safety", "https://github.com/dms-institute/ai-safety", "What keeps an AI safe as it gets more capable?", "ai-safety"],
   ["Optical swarm", "https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/projects/optical-swarm", "Check the physical limits of networks of miniature optical sensors.", "optical-swarm"],
   ["Self-assembling humanoid", "https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/projects/humanoid", "Test mechanical and cost assumptions for a robot under $1,000.", "humanoid"]
 ]
