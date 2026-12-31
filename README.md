@@ -28,6 +28,8 @@ FEL (Formal English Language) shows that a conclusion follows from its stated as
 | --- | --- | --- |
 | DMST Emergent Spacetime and Gravity | [120 tasks in 10 tracks](https://dmsinstitute.org/research/emergent-spacetime/) | [`results/emergent-spacetime/`](results/emergent-spacetime/) |
 | Neural Correlates of Consciousness (NCC) | [Seven tracks and starter checks](projects/ncc/) · [Qualia subprogram](projects/ncc/qualia/) | [Results](results/ncc/) |
+| Metre-scale optical swarm | [Six tasks and a starter check](projects/optical-swarm/) | [Results](results/optical-swarm/) |
+| Self-assembling humanoid under $1,000 | [Six tasks and a starter check](projects/humanoid/) | [Results](results/humanoid/) |
 
 ## Contribute
 
