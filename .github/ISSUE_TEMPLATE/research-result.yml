@@ -11,7 +11,12 @@ body:
     id: project
     attributes:
       label: Project
-      options: [DMST Emergent Spacetime and Gravity]
+      options:
+        - Aging and Biological Pattern Decoding
+        - Neural Correlates of Consciousness (NCC)
+        - DMST Emergent Spacetime and Gravity
+        - Metre-scale optical swarm
+        - Self-assembling humanoid under $1,000
     validations:
       required: true
   - type: input
