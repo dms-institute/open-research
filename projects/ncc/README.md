@@ -10,6 +10,8 @@ Start with `python3 intervention.py` in this folder. Each pair in the output is 
 
 ## NCC-1a · Qualia
 
+**[Qualia subprogram · Synesthesia and dreams](qualia/)** — Twelve tasks, including four on lucid dreaming and a synthetic test of whether letter–color matches carry over into dreams.
+
 What determines the color someone sees?
 
 Use CPB-050 to compare two accounts of why the same image can look different. Specify one change to the surrounding illumination cues while holding the target pixels fixed.
