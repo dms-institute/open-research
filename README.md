@@ -9,6 +9,7 @@ New contributors: see [START_HERE.md](START_HERE.md).
 | Project | Tasks | Results |
 | --- | --- | --- |
 | DMST Emergent Spacetime and Gravity | [120 tasks in 10 tracks](https://dmsinstitute.org/research/emergent-spacetime/) | [`results/emergent-spacetime/`](results/emergent-spacetime/) |
+| Neural Correlates of Consciousness (NCC) | [Six tracks and starter checks](projects/ncc/) | [Results](results/ncc/) |
 
 ## Contribute
 
