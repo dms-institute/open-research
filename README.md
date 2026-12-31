@@ -22,14 +22,23 @@ It reads all of DMSI's current open research, suggests tasks, works on the one y
 
 FEL (Formal English Language) shows that a conclusion follows from its stated assumptions and that units match. It does not show that the assumptions are true.
 
-## Projects
+## Research programs
 
-| Project | Tasks | Results |
+<!-- programs:start -->
+| Program | Research question or goal | Contribute |
 | --- | --- | --- |
-| DMST Emergent Spacetime and Gravity | [120 tasks in 10 tracks](https://dmsinstitute.org/research/emergent-spacetime/) | [`results/emergent-spacetime/`](results/emergent-spacetime/) |
-| Neural Correlates of Consciousness (NCC) | [Seven tracks and starter checks](projects/ncc/) · [Qualia subprogram](projects/ncc/qualia/) | [Results](results/ncc/) |
-| Metre-scale optical swarm | [Six tasks and a starter check](projects/optical-swarm/) | [Results](results/optical-swarm/) |
-| Self-assembling humanoid under $1,000 | [Six tasks and a starter check](projects/humanoid/) | [Results](results/humanoid/) |
+| [Aging and biological pattern decoding](https://dmsinstitute.org/research/aging/) | Can tissues retain information about a healthy shape but lose the ability to rebuild it? | [Tasks](projects/aging/) · [Results](results/aging/) |
+| [Consciousness](https://dmsinstitute.org/research/consciousness/) | Compare theories against a common set of reported experiences. | [Explore](https://dmsinstitute.org/research/consciousness/) |
+| [Neural correlates of consciousness](https://dmsinstitute.org/research/ncc/) | Test which changes in neural activity predict changes in experience. | [Tasks](projects/ncc/) · [Results](results/ncc/) |
+| [Qualia](https://dmsinstitute.org/research/ncc/qualia/) | Study synesthesia, dreams and meditation. | [Tasks](projects/ncc/qualia/) · [Results](results/ncc/) |
+| [Mind uploading](https://dmsinstitute.org/research/mind-uploading/) | What would a gradual change of substrate have to preserve? | [Explore](https://dmsinstitute.org/research/mind-uploading/) |
+| [Mathematics](https://dmsinstitute.org/research/math/) | Study effective dynamics and tackle open proof goals. | [Explore](https://dmsinstitute.org/research/math/) |
+| [Emergent spacetime and gravity](https://dmsinstitute.org/research/emergent-spacetime/) | Can a discrete causal structure recover gravitational physics? | [Tasks](projects/emergent-spacetime/) · [Results](results/emergent-spacetime/) |
+| [Dynamical Motif Systems Theory](https://git.dmsinstitute.org/DMSI/dmst-wm) | Investigate stable patterns of relations through models and proofs. | [Explore](https://git.dmsinstitute.org/DMSI/dmst-wm) |
+| [Artificial intelligence](https://github.com/dms-institute/geometric-cognition) | Test geometric approaches to reasoning on puzzles. | [Explore](https://github.com/dms-institute/geometric-cognition) |
+| [Optical swarm](https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/projects/optical-swarm) | Check the physical limits of networks of miniature optical sensors. | [Tasks](projects/optical-swarm/) · [Results](results/optical-swarm/) |
+| [Self-assembling humanoid](https://git.dmsinstitute.org/DMSI/open-research/src/branch/main/projects/humanoid) | Test mechanical and cost assumptions for a robot under $1,000. | [Tasks](projects/humanoid/) · [Results](results/humanoid/) |
+<!-- programs:end -->
 
 ## Contribute
 
