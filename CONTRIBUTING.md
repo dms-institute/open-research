@@ -1,5 +1,7 @@
 # Contributing
 
+Results, new tasks and new ideas all arrive as pull requests to this repository. It doesn't use issues.
+
 ## Lean proofs
 
 Put one file at `results/lean/<ID>/<your-github-handle>/Proof.lean` with `import Goals` and `theorem solution : DMSI.<ID>`, then run:
@@ -8,15 +10,13 @@ Put one file at `results/lean/<ID>/<your-github-handle>/Proof.lean` with `import
 python3 tools/dmsi.py check results/lean/<ID>/<your-github-handle>/Proof.lean
 ```
 
-The check compiles the proof in a sandbox (Linux with `bwrap`), replays it through Lean's kernel, and confirms that the statement is unchanged and only Lean's standard axioms are used. Put its output in the pull request. Nothing runs automatically there: a maintainer reruns the check with the goals and checker from `main` before merging. No issue is needed.
+The check compiles the proof in a sandbox (Linux with `bwrap`), replays it through Lean's kernel, and confirms that the statement is unchanged and only Lean's standard axioms are used. Put its output in the pull request. Nothing runs automatically there: a maintainer reruns the check with the goals and checker from `main` before merging.
 
-To propose a new goal, open an issue with the statement, why it matters and sources.
+To propose a new goal, open a pull request that adds it to `goals/lean/Goals.lean`, and say why it matters and where it comes from.
 
 ## Submitting any other result
 
-Open a [result issue](https://github.com/dms-institute/open-research/issues/new?template=research-result.yml) for every submission of this kind, including failed checks. No GitHub account? Email contact@dmsinstitute.org using the plain-text template linked from the project page.
-
-If the result includes code, data, or output, open a pull request that adds one folder:
+Open a pull request for every submission of this kind, including failed checks. No GitHub account? Email the same information to contact@dmsinstitute.org and a maintainer will add it with credit to you. The pull request adds one folder:
 
 ```
 results/<project>/<task-id>-<github-handle>/
@@ -28,9 +28,20 @@ For example: `results/emergent-spacetime/2.1b-octocat/`.
 
 Keep scripts self-contained. Use Python with NumPy or SciPy when a task calls for them, and pin the versions you used. Avoid committing large generated files; give the command that regenerates them.
 
+## Proposing an idea or task
+
+Add `projects/<name>/README.md`, or add a task to an existing project page. An early idea is fine. Include:
+
+- the question in one sentence, and why it matters
+- at least one task small enough to finish on its own
+- a **Check** for each task that could fail
+- what is already known, with sources
+
+Work on DMSI's software and hardware projects is proposed here too. Name the repository it belongs to. The code itself goes to that repository as a pull request.
+
 ## Review
 
-A maintainer reruns the check and labels the issue:
+A maintainer reruns the check and labels the pull request:
 
 - `needs-review`: submitted, not yet reproduced
 - `verified`: the check was reproduced and passed

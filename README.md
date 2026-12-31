@@ -1,6 +1,6 @@
 # DMSI Open Research
 
-Open research problems from the [Dynamical Motif Systems Institute](https://dmsinstitute.org/research/), split into small tasks that a person or an AI agent can complete and check.
+The one place for open work at the [Dynamical Motif Systems Institute](https://dmsinstitute.org/research/): ideas, tasks and results. Problems are split into small tasks that a person or an AI agent can complete and check. Everything arrives as a pull request, so there are no issues to file.
 
 New contributors: see [START_HERE.md](START_HERE.md).
 
@@ -31,6 +31,7 @@ FEL (Formal English Language) shows that a conclusion follows from its stated as
 | [Consciousness](https://dmsinstitute.org/research/consciousness/) | Compare theories against a common set of reported experiences. | [Explore](https://dmsinstitute.org/research/consciousness/) |
 | [Neural correlates of consciousness](https://dmsinstitute.org/research/ncc/) | Test which changes in neural activity predict changes in experience. | [Tasks](projects/ncc/) · [Results](results/ncc/) |
 | [Qualia](https://dmsinstitute.org/research/ncc/qualia/) | Study synesthesia, dreams and meditation. | [Tasks](projects/ncc/qualia/) · [Results](results/ncc/) |
+| [Cognitive enhancement](projects/cognitive-enhancement) | Can people get much smarter, and by what route? | [Tasks](projects/cognitive-enhancement/) · [Results](results/cognitive-enhancement/) |
 | [Mind uploading](https://dmsinstitute.org/research/mind-uploading/) | What would a gradual change of substrate have to preserve? | [Explore](https://dmsinstitute.org/research/mind-uploading/) |
 | [Mathematics](https://dmsinstitute.org/research/math/) | Study effective dynamics and tackle open proof goals. | [Explore](https://dmsinstitute.org/research/math/) |
 | [Emergent spacetime and gravity](https://dmsinstitute.org/research/emergent-spacetime/) | Can a discrete causal structure recover gravitational physics? | [Tasks](projects/emergent-spacetime/) · [Results](results/emergent-spacetime/) |
@@ -44,8 +45,9 @@ FEL (Formal English Language) shows that a conclusion follows from its stated as
 ## Contribute
 
 1. Pick one lettered task on a project page and run its stated check. Failed checks and counterexamples count as results.
-2. [Open a result issue](https://github.com/dms-institute/open-research/issues/new?template=research-result.yml).
-3. If the result includes code or data, open a pull request that adds it under `results/<project>/<task-id>-<handle>/` and link the issue.
+2. Open a pull request that adds your result under `results/<project>/<task-id>-<handle>/`.
+
+**Have a new idea?** Open a pull request that adds `projects/<name>/README.md` with the question and at least one task that has a check. It can be about any DMSI project, including its software. No GitHub account? Email contact@dmsinstitute.org.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the folder layout and how results are reviewed.
 

@@ -25,14 +25,14 @@ A result is settled once a maintainer reproduces it and labels it `verified` or 
 2. Reproduce someone else's `needs-review` result and comment with your output.
 3. Make an existing result's scripts self-contained and version-pinned.
 4. Propose clearer wording for a task whose check is ambiguous.
+5. Propose a new idea or task, following [CONTRIBUTING.md](CONTRIBUTING.md#proposing-an-idea-or-task).
 
 ## How to contribute
 
-1. Open a result issue using the research-result template.
-2. If you have code or data, create a branch from `main` and add one folder: `results/<project>/<task-id>-<handle>/` with a README (task ID, result, inputs and versions, reproduction command, output, limits).
-3. Keep it small; give the command that regenerates large files instead of committing them.
-4. Open a pull request against `main` on [GitHub](https://github.com/dms-institute/open-research) and link the issue.
+1. Create a branch from `main` and add one folder: `results/<project>/<task-id>-<handle>/` with a README (task ID, result, inputs and versions, reproduction command, output, limits).
+2. Keep it small; give the command that regenerates large files instead of committing them.
+3. Open a pull request against `main` on [GitHub](https://github.com/dms-institute/open-research).
 
 ## Who to ask
 
-David (DMSI). Open an issue on GitHub for questions, or mention it in your pull request.
+David (DMSI). Ask in your pull request, or email contact@dmsinstitute.org.
