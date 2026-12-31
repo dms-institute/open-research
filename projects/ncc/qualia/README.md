@@ -1,4 +1,4 @@
-# Qualia · Synesthesia and dreams
+# Qualia · Synesthesia, dreams and meditation
 
 [NCC program](../) · Qualia subprogram
 
@@ -44,6 +44,8 @@ Model where a person reports touch when watching another person’s cheek being 
 
 What changes at the instant you realize you are dreaming? Imagine looking at a red door. You recognize that you are asleep, yet the door stays red. Can awareness of dreaming change while the qualities of the scene remain stable?
 
+See also [Free will and agency](../#free-will-and-agency). Can you choose to open a door even if you cannot make it open?
+
 ### NCC-1i · What changes when lucidity begins?
 
 CPB-064
@@ -75,6 +77,42 @@ CPB-047 · CPB-084
 Design a test for someone whose waking letter–color pairings are stable. Ask for the color of a letter already in the dream, then compare a coded response with the waking map and the first waking recollection.
 
 **Check** · Include trials asking for the remembered association instead of the experienced color. Counterbalance response codes. State when the two accounts predict identical answers and how you would treat an absent letter or signal.
+
+### NCC-1m · Why does impossible physics sometimes seem ordinary until you wake up?
+
+CPB-064
+
+Imagine dropping a cup and watching it fall upward. One account says you need to recognize that you are dreaming to notice the violation. Another says you can spot the violation while still believing you are awake. Compare both with the possibility that different physical rules seemed plausible in the dream.
+
+**Check** · Use published or synthetic accounts. Code surprise, explicit recognition of a physical violation, recognition of dreaming and the first waking judgment separately. Include physically possible surprises. Look for a report of “that cannot happen” before lucidity. A waking judgment alone leaves in-dream monitoring uncertain.
+
+## Meditation, the void and breathwork
+
+What remains when the world seems to disappear? What determines the images that sometimes appear in its place? Use existing reports and published measurements for these tasks. A shared description across meditation, near-death experiences (NDEs) and breathwork is a starting point for comparison, not evidence of an identical state.
+
+### NCC-1n · Do meditators and near-death experiencers mean the same thing by “the void”?
+
+CPB-013 · CPB-020
+
+Compare accounts of meditative emptiness with reports of a void during an NDE. Hide the source and have two readers independently code darkness, spatial extent, bodily boundaries, time, emotion and the felt presence of an observer. Separate an experienced expanse of blackness from reports of awareness without sensory content and from gaps in memory.
+
+**Check** · Report agreement for each feature and compare the groups again without the word “void.” Keep unstated features unknown. Can a reader identify the source above chance on held-out accounts? Overlap alone cannot establish a common cause or the timing of an NDE.
+
+### NCC-1o · Which visual experiences recur in meditation and breathwork?
+
+CPB-011 · CPB-013
+
+Compare reports of spontaneous light during meditation with imagery and reported hallucinations during breathwork. Distinguish changes to a visible scene, isolated flashes, geometric patterns and fully formed scenes. Code whether each image felt imagined or perceptually present and whether the person could change it.
+
+**Check** · Compare the distribution of features across practices using similar prompts. Repeat without leading questions and separate eyes-open from eyes-closed reports. Do not classify a flash or vivid mental image as a hallucination on that basis alone.
+
+### NCC-1p · Does physiology predict what someone sees or just how intense it feels?
+
+CPB-011
+
+Use existing breathwork records with time-aligned reports and end-tidal carbon dioxide measurements. Compare a model predicting overall intensity with one that also predicts visual content. Account for differences in music, expectation and practice where recorded.
+
+**Check** · Hold out entire participants. Test whether adding the physiological signal improves prediction of visual content beyond reported intensity and context. If the data contain only a session score, mark the timing question unresolved. An association alone cannot establish a causal mechanism.
 
 ## Dream recall
 
@@ -131,6 +169,16 @@ Choose an ID, state two predictions and identify a result that would count again
 ## Starting literature
 
 These studies motivate the tasks. The waking-to-dream color test is an open proposal.
+
+- [Seeing the Void · Emptiness and awareness](https://link.springer.com/article/10.1007/s12671-024-02341-6)
+
+- [Greyson and Bush · Distressing near-death experiences](https://pubmed.ncbi.nlm.nih.gov/1557473/)
+
+- [Lindahl et al. · Light experiences during meditation](https://pubmed.ncbi.nlm.nih.gov/24427148/)
+
+- [Circular breathwork, carbon dioxide and altered states](https://www.nature.com/articles/s44271-025-00247-0)
+
+- [Gamma and Metzinger · Reports of pure awareness in meditation](https://pubmed.ncbi.nlm.nih.gov/34260614/)
 
 - [Voss et al. · Measuring insight and control in dreams](https://pubmed.ncbi.nlm.nih.gov/23220345/)
 

@@ -10,7 +10,7 @@ Start with `python3 intervention.py` in this folder. Each pair in the output is 
 
 ## NCC-1a · Qualia
 
-**[Qualia subprogram · Synesthesia and dreams](qualia/)** — Twelve tasks, including four on lucid dreaming and a synthetic test of whether letter–color matches carry over into dreams.
+**[Qualia subprogram · Synesthesia, dreams and meditation](qualia/)** — Sixteen tasks explore how experience changes across states. [Compare meditative emptiness, NDE void reports and visual experiences during breathwork](qualia/#meditation-the-void-and-breathwork).
 
 What determines the color someone sees?
 
@@ -57,6 +57,36 @@ What would a replacement have to preserve?
 Propose a mapping between the internal states of two systems that agree on baseline tasks. Specify a candidate invariant and a set of matched internal interventions before testing the mapping.
 
 **Check** Check whether intervening before mapping gives the same predicted state as mapping before intervening. Supply a counterexample or a bound over the tested states. Explain separately what remains unknown about subjective continuity and personal identity.
+
+## Free will and agency
+
+You realize you’re dreaming. You decide to open a red door, reach for the handle and find it locked. Did you lose the ability to choose, or only the ability to get the outcome you wanted?
+
+Test three capacities separately: choosing in response to reasons, revising an intention and recognizing an action as your own. The tests can distinguish mechanisms of agency. They leave open whether someone could choose differently under exactly identical conditions.
+
+### NCC-7a · Does recognizing a dream change how you choose?
+
+CPB-064 · CPB-084
+
+In paired dream accounts or a simulation, keep the options fixed and vary a reason to choose one door over another. Compare choices before and after the dreamer recognizes the dream. One model predicts greater sensitivity to reasons after recognition. Another predicts only greater confidence in the choice.
+
+**Check** · Score recognition, stated intention, attempted action, outcome and confidence separately. Compare the effect of changing the reason across states. Include transitions with no reported change in lucidity. Mark missing intentions as unknown. A before-and-after difference alone cannot establish that lucidity caused it.
+
+### NCC-7b · Can reflection change a decision already in progress?
+
+CPB-064
+
+Build two agents with identical initial choices. Give both a late warning that the chosen route is blocked. In one agent the monitor can revise the plan. In the other it can only describe the plan.
+
+**Check** · Cut the monitor’s feedback path while preserving its readout. Compare rerouting rates with and without the warning, then restore the path. Check that both agents still detect the warning and can use either route. Explain what would link the feedback mechanism to conscious reflection.
+
+### NCC-7c · When does an action feel like mine?
+
+CPB-065
+
+Compare an account that attributes authorship from the initial intention with one that uses the match between expected and observed consequences. In synthetic trials, vary whether an action was self-selected and whether its outcome matched the prediction independently.
+
+**Check** · Predict authorship ratings in all four conditions before examining any data. Include a self-chosen action that fails and an imposed action that succeeds. Report actual control and felt authorship separately.
 
 ## Resources
 
